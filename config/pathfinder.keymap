@@ -63,6 +63,16 @@
 
             label = "SPLITRIGHT";
         };
+
+        bitwarden_otp: bitwarden_otp {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&macro_wait_time 250>, <&kp LC(LS(L)) &kp LC(F13)>;
+
+            label = "BITWARDEN_OTP";
+            wait-ms = <250>;
+            tap-ms = <250>;
+        };
     };
 
     keymap {
@@ -90,11 +100,11 @@
 
         FuncsArrows {
             bindings = <
-&none   &kp F1   &kp F2   &kp F3   &kp F4   &kp F5                       &kp F6           &kp F7     &kp F8    &kp F9    &kp F10    &none
-&trans  &kp F11  &kp F12  &kp F13  &kp F14  &kp F15  &none               &kp PRINTSCREEN  &kp PG_UP  &kp HOME  &kp UP    &kp END    &none  &none
-&trans  &none    &none    &none    &none    &none    &none               &kp CLCK         &kp PG_DN  &kp LEFT  &kp DOWN  &kp RIGHT  &none  &none
-&trans  &none    &none    &none    &none    &none    &none               &none            &none      &none     &none     &none      &none  &trans
-                          &trans   &trans   &trans          &lt 3 SPACE  &kp DELETE       &trans
+&none   &kp F1   &kp F2   &kp F3          &kp F4   &kp F5                       &kp F6           &kp F7     &kp F8    &kp F9    &kp F10    &none
+&trans  &kp F11  &kp F12  &bitwarden_otp  &kp F14  &kp F15  &none               &kp PRINTSCREEN  &kp PG_UP  &kp HOME  &kp UP    &kp END    &none  &none
+&trans  &none    &none    &none           &none    &none    &none               &kp CLCK         &kp PG_DN  &kp LEFT  &kp DOWN  &kp RIGHT  &none  &none
+&trans  &none    &none    &none           &none    &none    &none               &none            &none      &none     &none     &none      &none  &trans
+                          &trans          &trans   &trans          &lt 3 SPACE  &kp DELETE       &trans
             >;
         };
 
