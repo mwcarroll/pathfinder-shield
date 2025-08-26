@@ -67,7 +67,9 @@
         bitwarden_otp: bitwarden_otp {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&macro_wait_time 250>, <&kp LC(LS(L)) &kp LC(F13)>;
+            bindings =
+                <&macro_wait_time 250>,
+                <&kp LC(LS(L)) &kp TAB &kp LC(F13)>;
 
             label = "BITWARDEN_OTP";
             wait-ms = <250>;
