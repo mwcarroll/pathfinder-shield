@@ -111,11 +111,11 @@
 
         MultiSelectNav {
             bindings = <
-&none  &none  &none  &none   &none   &none                  &none        &none          &none                   &none                   &none                    &none
-&none  &none  &none  &none   &none   &none   &none          &bootloader  &kp PAGE_UP    &kp HOME                &kp LS(LA(UP_ARROW))    &kp END                  &none  &none
-&none  &none  &none  &none   &none   &none   &none          &none        &kp PAGE_DOWN  &kp LS(LA(LEFT_ARROW))  &kp LS(LA(DOWN_ARROW))  &kp LS(LA(RIGHT_ARROW))  &none  &none
-&none  &none  &none  &none   &none   &none   &none          &none        &none          &none                   &none                   &none                    &none  &to 0
-                     &trans  &trans  &trans         &trans  &none        &none
+&none  &none  &none  &none           &none   &none                  &none        &none          &none                   &none                   &none                    &none
+&none  &none  &none  &bitwarden_otp  &none   &none   &none          &bootloader  &kp PAGE_UP    &kp HOME                &kp LS(LA(UP_ARROW))    &kp END                  &none  &none
+&none  &none  &none  &none           &none   &none   &none          &none        &kp PAGE_DOWN  &kp LS(LA(LEFT_ARROW))  &kp LS(LA(DOWN_ARROW))  &kp LS(LA(RIGHT_ARROW))  &none  &none
+&none  &none  &none  &none           &none   &none   &none          &none        &none          &none                   &none                   &none                    &none  &to 0
+                     &trans          &trans  &trans         &trans  &none        &none
             >;
         };
     };
